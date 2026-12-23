@@ -3,6 +3,7 @@
   border: 1px solid currentColor;
   background: transparent;
   cursor: pointer;
+  transition: background 120ms;
 }
 
 .button:hover {
